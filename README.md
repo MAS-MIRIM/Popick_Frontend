@@ -4,7 +4,7 @@
 
 https://github.com/MAS-MIRIM/Popick_Frontend
 
-- 담당 : 기획, FE 개발 (React Native)
+- 담당 : 기획, 발표
 - 25.07.26 ~ 25.07.27, U/THON 25
 
 ### 📢 소개
@@ -56,16 +56,9 @@ https://github.com/MAS-MIRIM/Popick_Frontend
 ### 🤲🏻 기여한 부분
 
 - **아이디어 구체화** : 팀에서 제안한 아이디어를 정리하고, 기능으로 세분화하는 과정에 참여했습니다.
-- **전체 FE 개발** : React Native를 활용한 크로스 플랫폼 모바일 앱 전체 개발
-  - 컴포넌트 아키텍처 설계 및 구현
-  - React Navigation 기반 화면 전환 로직
-  - AsyncStorage를 활용한 로컬 데이터 영속성 관리
-  - API 서비스 레이어 구현 및 타입 정의
-  - styled-components를 활용한 스타일링
-  - 성격 테스트 알고리즘 구현 및 결과 계산 로직
-  - WebView 기반 유튜브 쇼츠 통합
+- **발표** : U/THON 25 최종 발표를 담당했습니다.
 
-### 💥 트러블슈팅
+### 💥 트러블슈팅 (팀 개발 과정)
 
 #### 1. iOS 빌드 환경 설정 및 CocoaPods 의존성 충돌
 
